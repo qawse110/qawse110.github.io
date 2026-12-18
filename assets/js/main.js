@@ -130,7 +130,7 @@
       '    <div class="mobile__bar mobile__bar--72"></div>',
       '    <div class="mobile__bar mobile__bar--48"></div>',
       '  </div>',
-      '  <div class="art__tag art__tag--a"><span class="art__tag-dot"></span>SAFE SLOT</div>',
+      '  <div class="art__tag art__tag--a"><span class="art__tag-dot"></span>SHELL.OVERLAY</div>',
       '  <div class="art__tag art__tag--b">NARROW VIEWPORT</div>',
       '</div>'
     ].join('');
